@@ -1,0 +1,32 @@
+Welcome to our Knowledge Base!
+
+About Our Company:
+We are a technology company specializing in AI-powered solutions. Founded in 2020, we have grown to serve over 10,000 customers worldwide.
+
+Products and Services:
+1. AI Chatbot Platform - Build custom chatbots for your business
+2. Data Analytics Suite - Analyze your business data with AI
+3. Automation Tools - Automate repetitive tasks
+
+Pricing:
+- Starter Plan: $29/month - Up to 1,000 conversations
+- Professional Plan: $99/month - Up to 10,000 conversations
+- Enterprise Plan: Custom pricing - Unlimited conversations
+
+Support:
+- Email: support@example.com
+- Phone: 1-800-123-4567
+- Hours: Monday to Friday, 9 AM - 6 PM EST
+
+FAQs:
+Q: How do I reset my password?
+A: Click on "Forgot Password" on the login page and follow the instructions.
+
+Q: Can I cancel my subscription anytime?
+A: Yes, you can cancel your subscription at any time from your account settings.
+
+Q: Do you offer a free trial?
+A: Yes, we offer a 14-day free trial for all plans.
+
+Q: What payment methods do you accept?
+A: We accept all major credit cards, PayPal, and bank transfers for enterprise plans.
